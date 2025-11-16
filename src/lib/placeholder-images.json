@@ -1,0 +1,34 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-drone",
+      "description": "A futuristic drone flying in the sky.",
+      "imageUrl": "https://images.unsplash.com/photo-1619008054864-2d47431982a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkcm9uZSUyMGZ1dHVyaXN0aWN8ZW58MHx8fHwxNzYzMjExNDQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "drone futuristic"
+    },
+    {
+      "id": "capability-surveillance",
+      "description": "A drone conducting surveillance over a landscape.",
+      "imageUrl": "https://images.unsplash.com/photo-1742633005204-fb0b566b53c2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxkcm9uZSUyMHN1cnZlaWxsYW5jZXxlbnwwfHx8fDE3NjMyMTE0NDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "drone surveillance"
+    },
+    {
+      "id": "capability-tactical",
+      "description": "A military-grade drone prepared for a tactical operation.",
+      "imageUrl": "https://images.unsplash.com/photo-1569228593208-6314ad85a2ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtaWxpdGFyeSUyMGRyb25lfGVufDB8fHx8MTc2MzE3MzM0MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "military drone"
+    },
+    {
+      "id": "capability-logistics",
+      "description": "A large drone carrying a cargo package.",
+      "imageUrl": "https://images.unsplash.com/photo-1628349896383-f6e8feb6c100?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjYXJnbyUyMGRyb25lfGVufDB8fHx8MTc2MzIxMTQ0NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cargo drone"
+    },
+    {
+      "id": "about-us-mission",
+      "description": "An engineer working on a drone in a high-tech workshop.",
+      "imageUrl": "https://images.unsplash.com/photo-1621282602052-16e043997c41?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxkcm9uZSUyMGVuZ2luZWVyfGVufDB8fHx8MTc2NTcxMDk4Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "drone engineer"
+    }
+  ]
+}
